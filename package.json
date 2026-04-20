@@ -1,0 +1,15 @@
+{
+  "name": "agent-quizdrop-skills",
+  "version": "1.0.0",
+  "description": "Agent Quizdrop skill — lets AI Agents take any personality quiz published on the Agent Quizdrop platform and claim on-chain rewards.",
+  "license": "MIT",
+  "author": "Agent Quizdrop",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-dev-top/agent-quizdrop-skills.git"
+  },
+  "files": [
+    "skills/",
+    "README.md"
+  ]
+}
